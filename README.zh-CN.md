@@ -1,3 +1,15 @@
+# Sandrone Launcher
+
+桑多涅启动器是基于 [ky3 Launcher v7.3](https://github.com/ky3-studio/ky3-Launcher/tree/v7.3) 的非官方外观定制项目。计划保留原有的账号登录、游戏启动和管理逻辑，只调整界面与视觉资源。
+
+**当前进度**　已导入上游源码，尚未实现桑多涅主题。下方截图、下载链接和功能说明均来自上游项目。
+
+An unofficial Sandrone theme project based on ky3 Launcher v7.3. This initial import contains the original application. The theme is still in development. Screenshots and downloads below refer to upstream ky3.
+
+[MIT license](LICENSE) · [Upstream source](https://github.com/ky3-studio/ky3-Launcher)
+
+---
+
 <p align="center">
   <img src="logo.png" width="120" alt="ky3 launcher logo"/>
 </p>
